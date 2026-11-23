@@ -6,8 +6,8 @@ import org.springframework.boot.test.context.SpringBootTest;
 @SpringBootTest
 class TickstreamApplicationTests {
 
-	@Test
-	void contextLoads() {
-	}
-
+    @Test
+    void deveCarregarContextoDaAplicacao() {
+        // Garante que o contexto Spring sobe com todas as configurações válidas.
+    }
 }
